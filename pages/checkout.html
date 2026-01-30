@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout - title</title>
+  <link rel="stylesheet" href="/css/checkout.css" />
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <div id="nav"></div>
+  <div class="order-summary">
+    <div class="order-summary-header">
+      <div class="order-summary-toggle">
+        <button id="toggleSummary" aria-expanded="false">
+          <span class="toggle-text">Show Order Summary</span>
+          <span class="toggle-price">$530.00</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="checkout-container">
+    <div class="checkout-details">
+      <form action="">
+        <div class="contact checkout-form-section">
+          <div class="contact-title-wrapper">
+            <h2 class="checkout-form-title">Contact</h2>
+            <span>Login</span>
+          </div>
+          <div class="input-wrapper">
+            <input type="text" placeholder="Email Address" name="email" />
+          </div>
+        </div>
+        <div class="billing-deatils checkout-form-section">
+          <h2 class="checkout-form-title">Billing Details</h2>
+          <div class="address-section">
+            <div class="multiple-input-wrapper">
+              <div class="input-wrapper">
+                <input type="text" placeholder="First Name *" name="fName" />
+
+              </div>
+              <div class="input-wrapper">
+
+                <input type="text" placeholder="Last Name *" name="lName" />
+              </div>
+            </div>
+            <div class="input-wrapper">
+              <select class="form-select" autocomplete="country" name="country" required></select>
+
+            </div>
+            <div class="input-wrapper">
+              <input type="text" placeholder="House number and street name *" name="address" />
+
+            </div>
+            <div class="input-wrapper">
+              <input type="text" placeholder="Apartment, suite, unit, etc.(optional)" name="second-address" />
+
+            </div>
+            <div class="multiple-input-wrapper">
+              <div class="input-wrapper">
+                <input type="text" placeholder="Townn/City *" name="city" />
+
+              </div>
+              <div class="input-wrapper">
+                <select class="form-select" autocomplete="state" name="state" required></select>
+
+              </div>
+              <div class="input-wrapper">
+                <input type="text" placeholder="Postalcode / ZIP *" name="postal" />
+
+              </div>
+            </div>
+            <div class="input-wrapper">
+              <input type="text" placeholder="Phone *" name="phone" />
+            </div>
+          </div>
+          <div class="div checkbox-wrapper">
+            <input type="checkbox" name="another-address" />
+            <label>Ship to a different address?</label>
+          </div>
+          <div class="another-address-section"></div>
+          <textarea name="notes" rows="1"
+            placeholder="Notes about your order, e.g. special notes for delivery."></textarea>
+        </div>
+        <div class="shipping checkout-form-section">
+          <h2 class="checkout-form-title">Shipping</h2>
+          <div class="shipping-info invalid">
+            <p>
+              There are no shipping options available. Please ensure that your
+              address has been entered correctly, or contact us if you need
+              any help.
+            </p>
+          </div>
+        </div>
+        <div class="paymemt checkout-form-section">
+          <h2 class="checkout-form-title">Payment</h2>
+          <div class="payment-methods">
+            <label class="payment-option">
+              <div class="payment-info-wrapper">
+                <input type="radio" name="payment" />
+                <span class="radio"></span>
+                <span class="title">Direct bank transfer</span>
+              </div>
+
+              <div class="payment-desc">
+                Make your payment directly into our bank account.
+              </div>
+            </label>
+
+            <label class="payment-option">
+              <div class="payment-info-wrapper">
+                <input type="radio" name="payment" />
+                <span class="radio"></span>
+                <span class="title">Check payments</span>
+              </div>
+
+              <div class="payment-desc">
+                Please send a check to the store address.
+              </div>
+            </label>
+
+            <label class="payment-option">
+              <div class="payment-info-wrapper">
+                <input type="radio" name="payment" />
+                <span class="radio"></span>
+                <span class="title">Cash on delivery</span>
+              </div>
+
+              <div class="payment-desc">Pay with cash upon delivery.</div>
+            </label>
+
+            <label class="payment-option">
+              <div class="payment-info-wrapper">
+                <input type="radio" name="payment" />
+                <span class="radio"></span>
+                <span class="title">
+                  PayPal
+                  <img class="cards" src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" />
+                </span>
+              </div>
+
+              <div class="payment-desc">
+                Pay via PayPal; you can pay with your credit card if you don’t
+                have a PayPal account.
+              </div>
+            </label>
+          </div>
+          <button type="submit" class="submit" disabled>Place Order</button>
+        </div>
+      </form>
+    </div>
+    <div class="cart-view">
+      <div class="items">
+        <div class="item">
+          <div class="item-wrapper">
+            <div class="image-wrapper">
+              <img
+                src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory2-b-300x300.jpg"
+                alt=""></img>
+              <div class="count">1</div>
+            </div>
+            <div class="item-name">Necklafdsfsdfsdfgsgtsftgce</div>
+          </div>
+          <div class="price">$ 360</div>
+        </div>
+        <div class="item">
+          <div class="item-wrapper">
+            <div class="image-wrapper">
+              <img
+                src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory2-b-300x300.jpg"
+                alt=""></img>
+              <div class="count">1</div>
+            </div>
+            <div class="item-name">Necklafdsfsdfsdfgsgtsftgce</div>
+          </div>
+          <div class="price">$ 360</div>
+        </div>
+        <div class="item">
+          <div class="item-wrapper">
+            <div class="image-wrapper">
+              <img
+                src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory2-b-300x300.jpg"
+                alt=""></img>
+              <div class="count">1</div>
+            </div>
+            <div class="item-name">Necklafdsfsdfsdfgsgtsftgce</div>
+          </div>
+          <div class="price">$ 360</div>
+        </div>
+
+      </div>
+      <div class="coupon-section">
+        <input type="text" placeholder="Enter Coupon">
+        <button class="check-coupon">Apply</button>
+      </div>
+      <div class="subtotal-section">
+        <p class="cart-header">Subtotal</p>
+        <p class="section price" id="subtotal">$ 360</p>
+      </div>
+      <div class="shipping-fees-section">
+        <p class="cart-header">Shipping Fees</p>
+        <p class="section price invalid" id="shipping">Select address First</p>
+      </div>
+      <div class="total-section">
+        <p class="cart-header">Total</p>
+        <p class="section price total-order" id="total">$ 360</p>
+      </div>
+    </div>
+  </div>
+  <div id="footer"></div>
+  <script type = "module" src="/js/pages/checkout.js"></script>
+</body>
+
+</html>
