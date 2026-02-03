@@ -127,22 +127,22 @@ body {
     transform: none;
     margin: 40px auto;
   }
-  .logo{
+  .logo {
     padding: 20px;
     text-align: center;
   }
-  .container{
-    background-image: url(./Image.png);
+  .container {
+    background-image: url(/assets/images/login.jpeg);
     background-repeat: no-repeat;
     background-size: cover;
   }
   .container h2 {
     color: #fff;
   }
-  .container label{
+  .container label {
     color: #fff;
   }
-  .container p{
+  .container p {
     color: #fff;
   }
   .container a {

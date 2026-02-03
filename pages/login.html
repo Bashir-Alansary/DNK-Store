@@ -1,89 +1,65 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link rel="stylesheet" href="/css/login.css" />
-    <link rel="stylesheet" href="/Bon/Css/normalize.css" />
-    <title>DNK | Login</title>
-  </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <body>
-    <div class="main">
-      <div class="logo">
-        <img src="/assets/images/login-logo.png" alt="" />
-      </div>
+  <link rel="stylesheet" href="/css/login.css" />
+  <title>DNK | Login</title>
+</head>
 
-      <div class="auth-layout">
-        <div class="container">
-          <form class="login-form" method="post">
-            <h2>Login</h2>
-
-            <label for="loginEmail">Email</label>
-            <input
-              id="loginEmail"
-              type="email"
-              placeholder="Enter your email"
-              required
-            />
-
-            <label for="loginPassword">Password</label>
-            <input
-              id="loginPassword"
-              type="password"
-              placeholder="Enter your password"
-              required
-            />
-
-            <button id="loginButton" type="submit">Login</button>
-            <p>
-              Don't have an account?
-              <a href="#" class="switch-to-register">Register</a>
-            </p>
-          </form>
-
-          <form class="register-form" method="post">
-            <h2>Register</h2>
-
-            <label for="registerUsername">Username</label>
-            <input
-              id="registerUsername"
-              type="text"
-              placeholder="user name"
-              required
-            />
-
-            <label for="registerEmail">Email</label>
-            <input
-              id="registerEmail"
-              type="email"
-              placeholder="Email"
-              required
-            />
-
-            <label for="registerPassword">Password</label>
-            <input
-              id="registerPassword"
-              type="password"
-              placeholder="Password"
-              required
-            />
-
-            <button id="registerButton" type="submit">Register</button>
-            <p>
-              Already have an account?
-              <a href="#" class="switch-to-login">Login</a>
-            </p>
-          </form>
-        </div>
-
-        <div class="image">
-          <img src="/assets/images/login.jpeg" alt="fashion store" />
-        </div>
-      </div>
-
-      <script type="module" src="/js/pages/login.js"></script>
+<body>
+  <div class="main">
+    <div class="logo">
+      <img src="/assets/images/login-logo.png" alt="" />
     </div>
-  </body>
+
+    <div class="auth-layout">
+      <div class="container">
+        <form class="login-form" method="post">
+          <h2>Login</h2>
+
+          <label for="loginEmail">Email</label>
+          <input id="loginEmail" type="email" placeholder="Enter your email" required />
+
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" type="password" placeholder="Enter your password" required />
+
+          <button id="loginButton" type="submit">Login</button>
+          <p>
+            Don't have an account?
+            <a href="#" class="switch-to-register">Register</a>
+          </p>
+        </form>
+
+        <form class="register-form" method="post">
+          <h2>Register</h2>
+
+          <label for="registerUsername">Username</label>
+          <input id="registerUsername" type="text" placeholder="user name" required />
+
+          <label for="registerEmail">Email</label>
+          <input id="registerEmail" type="email" placeholder="Email" required />
+
+          <label for="registerPassword">Password</label>
+          <input id="registerPassword" type="password" placeholder="Password" required />
+
+          <button id="registerButton" type="submit">Register</button>
+          <p>
+            Already have an account?
+            <a href="#" class="switch-to-login">Login</a>
+          </p>
+        </form>
+      </div>
+
+      <div class="image">
+        <img src="/assets/images/login.jpeg" alt="fashion store" />
+      </div>
+    </div>
+
+    <script type="module" src="/js/pages/login.js"></script>
+  </div>
+</body>
+
 </html>

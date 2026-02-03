@@ -14,6 +14,7 @@ function showLogin() {
     loginForm.style.display = 'flex';
 }
 
+//=====switch==============
 switchToRegister.addEventListener('click', function (e) {
     e.preventDefault();
     showRegister();
@@ -30,6 +31,7 @@ function isValidPassword(password) {
     return passwordRegex.test(password);
 }
 
+//=====register==============
 registerForm.addEventListener('submit', function (e) {
     e.preventDefault();
 
@@ -76,6 +78,7 @@ registerForm.addEventListener('submit', function (e) {
     registerForm.reset();
 });
 
+//=====login==============
 loginForm.addEventListener('submit', function (e) {
     e.preventDefault();
 
@@ -92,7 +95,7 @@ loginForm.addEventListener('submit', function (e) {
 
     if (user) {
         alert(`Welcome ${user.username}`);
-        window.location.href = "/Project/index.html";
+        window.location.href = "../index.html";
     } else {
         alert("Invalid email or password");
     }
