@@ -3,6 +3,7 @@ import {
   getAllProducts,
   getProductsByPriceRange,
   getPrice,
+  getFeaturedProducts,
 } from "/js/utils/product.js";
 import { createProductCard } from "/js/utils/productcard.js";
 
@@ -98,3 +99,47 @@ filterBtn.addEventListener("click", function () {
 closeBtn.addEventListener("click", function () {
   sidebar.classList.remove("active");
 });
+
+// Best Sellers Sidebar Rendering
+function renderBestSellers() {
+  const bestSellersContainer = document.querySelector(".our-best-sellers-list");
+  if (!bestSellersContainer) return;
+
+  const featured = getFeaturedProducts().slice(0, 5); // Show top 5
+  bestSellersContainer.innerHTML = "";
+
+  featured.forEach(product => {
+    const li = document.createElement("li");
+    li.className = "best-seller-item";
+
+    // Calculate rating stars
+    let ratingStars = "";
+    const rating = Math.round(product.rating || 5);
+    for (let i = 1; i <= 5; i++) {
+      ratingStars += `<i class="fa-${i <= rating ? 'solid' : 'regular'} fa-star star"></i>`;
+    }
+
+    li.innerHTML = `
+      <a href="/pages/product.html?id=${product.id}" class="product-img">
+          <img width="64" height="64" src="${product.images[0]}" alt="${product.name}" />
+      </a>
+
+      <div class="best-seller-info">
+          <a href="/pages/product.html?id=${product.id}">
+              <h3 class="product-name">${product.name}</h3>
+          </a>
+
+          <div class="rating">
+              ${ratingStars}
+          </div>
+
+          <div class="price">
+              <span class="current-price">${product.price}</span>
+          </div>
+      </div>
+    `;
+    bestSellersContainer.appendChild(li);
+  });
+}
+
+renderBestSellers();
