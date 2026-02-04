@@ -526,13 +526,7 @@ a {
 
 /* media querey */
 @media screen and (max-width: 1200px) {
-  .white-btn,
-  .transparent-btn {
-    display: block;
-    width: 100%;
-    text-align: center;
-  }
-
+  
   .navbar .content {
     height: 70px;
   }

@@ -40,7 +40,7 @@ async function initProductPage() {
     link.href = `/pages/shop.html?category=${product.category}`;
     link.innerText = product.category;
   });
-
+  document.querySelector("span.current").innerText = product.name;
   setupRelatedProductsListeners(product.category);
 }
 
@@ -57,8 +57,11 @@ function displayProductDetails(product) {
   product.images?.forEach((imgSrc, index) => {
     const img = document.createElement("img");
     img.src = imgSrc;
-    img.addEventListener("click", () => {
+    img.addEventListener("mouseover", () => {
       document.querySelector(".mainImge img").src = imgSrc;
+    });
+    img.addEventListener("mouseout", () => {
+      document.querySelector(".mainImge img").src = product.images?.[0] || "";
     });
     thumbnailsContainer.appendChild(img);
   });
@@ -86,11 +89,10 @@ function displayProductDetails(product) {
 
 function setupRelatedProductsListeners(category) {
   const relatedProductsContainer = document.querySelector(".products-list");
-  const relatedProducts = getProductsByCategory(category);
+  const relatedProducts = getProductsByCategory(category).slice(0, 4);
   relatedProducts.forEach((product) => {
     const productCard = createProductCard(product.id);
     relatedProductsContainer.appendChild(productCard);
-    if (relatedProductsContainer.childElementCount > 4) return;
   });
 }
 
