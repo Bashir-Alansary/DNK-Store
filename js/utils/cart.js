@@ -12,10 +12,11 @@ export function getUserCart() {
   return cart || { userId: id, items: [] };
 }
 
-export function addToCart(productId, quantity = 1,variation = undefined) {
+export function addToCart(productId, quantity = 1, variation = undefined) {
   if (!productId) return;
   let cart = getUserCart();
   let addedItem = false;
+  quantity = Number(quantity) || 1;
   cart.items.forEach((item) => {
     if (item.productId == productId && item.variation == variation) {
       if (item.quantity < 0) item.quantity = 0;
@@ -23,31 +24,33 @@ export function addToCart(productId, quantity = 1,variation = undefined) {
       addedItem = true;
     }
   });
+
   if (!addedItem) {
     cart.items.push({ productId: productId, quantity: quantity, variation: variation });
   }
+
+  // الجزء الخاص بالضيف سليم
   if (cart.userId == "guest") {
     sessionStorage.setItem("cart", JSON.stringify(cart));
     reloadCart();
     return;
   }
+
+  // --- التصحيح هنا للمستخدمين المسجلين ---
   let carts = JSON.parse(localStorage.getItem("carts") || "[]");
-  let found = false;
-  carts.array.forEach((e) => {
-    if (e.userId == id) {
-      found = true;
-      e = cart;
-    }
-  });
-  if (!found) {
-    carts.array.push({
-      userId: id,
-      items: [{ productId: productId, quantity: quantity }],
-    });
+  // البحث عن مكان السلة الحالية في المصفوفة
+  let cartIndex = carts.findIndex((c) => c.userId == cart.userId);
+
+  if (cartIndex !== -1) {
+    carts[cartIndex] = cart; // تحديث السلة الموجودة
+  } else {
+    carts.push(cart); // إضافة سلة جديدة
   }
+
   localStorage.setItem("carts", JSON.stringify(carts));
   reloadCart();
 }
+
 
 export function removeFromCart(productId,variation = undefined) {
   if (!productId) return;
@@ -73,6 +76,7 @@ export function removeFromCart(productId,variation = undefined) {
   localStorage.setItem("carts", JSON.stringify(carts));
   reloadCart();
 }
+
 
 export function removeItemFromCart(productId,variation = undefined) {
   if (!productId) return;
@@ -122,7 +126,7 @@ const cartItemTemplate = await (
 ).text();
 function createCartItemElement(productId, quantity, variation) {
   const product = getProductByID(productId);
-  if (!product.id) return null;
+  if (!product.id) return removeItemFromCart(productId);
   const itemElement = document.createElement("div");
   itemElement.innerHTML = cartItemTemplate;
   const cartItem = itemElement.querySelector(".cart-item").cloneNode(true);
@@ -157,9 +161,12 @@ function createCartItemElement(productId, quantity, variation) {
 export function reloadCart() {
   let cart = getUserCart();
   let cartItemsContainer = document.querySelector(".cart-items");
+  console.log(cartItemsContainer);
+  
   if (!cartItemsContainer) return;
   cartItemsContainer.innerHTML = "";
   cart.items.forEach((item) => {
+    
     let cartItemElement = createCartItemElement(  
       item.productId,
       item.quantity,
@@ -198,3 +205,7 @@ function updateCartMetadata() {
     el.innerText = `$${totalPrice.toFixed(2)}`;
   });
 }
+
+window.addToCart = addToCart;
+window.getUserCart = getUserCart;
+window.reloadCart = reloadCart;

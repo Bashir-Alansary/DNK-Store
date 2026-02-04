@@ -36,7 +36,7 @@
     ]
   },
   {
-    "id": 28,
+    "id": 2,
     "slug": "stainless-steel-sunglasses",
     "name": "Stainless Steel Sunglasses",
     "category": "Accessories",
@@ -67,7 +67,7 @@
     "rating": 4.5
   },
   {
-    "id": 29,
+    "id": 3,
     "slug": "vintage-band-tshirt",
     "name": "Vintage Band Tshirt",
     "category": "Men",
@@ -97,7 +97,7 @@
     ]
   },
   {
-    "id": 30,
+    "id": 4,
     "slug": "linen-cargo-pants",
     "name": "Linen Cargo Pants",
     "category": "Men",
@@ -128,7 +128,7 @@
     "featured": true
   },
   {
-    "id": 31,
+    "id": 5,
     "slug": "floral-summer-dress",
     "name": "Floral Summer Dress",
     "category": "Women",
@@ -141,7 +141,7 @@
     "rating": 5
   },
   {
-    "id": 32,
+    "id": 6,
     "slug": "minimalist-leather-crossbody",
     "name": "Minimalist Leather Crossbody",
     "category": "Accessories",
@@ -153,7 +153,7 @@
     "variations": []
   },
   {
-    "id": 33,
+    "id": 7,
     "slug": "premium-cotton-socks-pack",
     "name": "Premium Cotton Socks Pack",
     "category": "Men",
@@ -166,7 +166,7 @@
     "featured": true
   },
   {
-    "id": 34,
+    "id": 8,
     "slug": "athletic-leggings",
     "name": "Athletic Leggings",
     "category": "Women",
@@ -196,7 +196,7 @@
     ]
   },
   {
-    "id": 35,
+    "id": 9,
     "slug": "classic-fedora-hat",
     "name": "Classic Fedora Hat",
     "category": "Accessories",
@@ -227,7 +227,7 @@
     "rating": 4
   },
   {
-    "id": 36,
+    "id": 10,
     "slug": "eco-friendly-bomber-jacket",
     "name": "Eco-Friendly Bomber Jacket",
     "category": "Men",
@@ -239,7 +239,7 @@
     "variations": []
   },
   {
-    "id": 37,
+    "id": 11,
     "slug": "ripped-boyfriend-jeans",
     "name": "Ripped Boyfriend Jeans",
     "category": "Women",
@@ -252,7 +252,7 @@
     "featured": true
   },
   {
-    "id": 38,
+    "id": 12,
     "slug": "quilted-puffer-vest",
     "name": "Quilted Puffer Vest",
     "category": "Men",
@@ -282,7 +282,7 @@
     ]
   },
   {
-    "id": 39,
+    "id": 13,
     "slug": "long-sleeve-crop-top",
     "name": "Long Sleeve Crop Top",
     "category": "Women",
@@ -295,7 +295,7 @@
     "rating": 4.5
   },
   {
-    "id": 3,
+    "id": 14,
     "slug": "graphic-tshirt",
     "name": "Graphic Tshirt",
     "category": "Women",
@@ -331,7 +331,7 @@
     ]
   },
   {
-    "id": 4,
+    "id": 15,
     "slug": "dnk-tshirt",
     "name": "DNK Tshirt",
     "category": "Men",
@@ -361,7 +361,7 @@
     ]
   },
   {
-    "id": 5,
+    "id": 16,
     "slug": "classic-hoodie",
     "name": "Classic Hoodie",
     "category": "Men",
@@ -397,7 +397,7 @@
     ]
   },
   {
-    "id": 6,
+    "id": 17,
     "slug": "dark-blue-jeans",
     "name": "Dark Blue Jeans",
     "category": "Men",
@@ -411,7 +411,7 @@
     "rating": 1
   },
   {
-    "id": 7,
+    "id": 18,
     "slug": "dark-gray-jeans",
     "name": "Dark Gray Jeans",
     "category": "Men",
@@ -423,7 +423,7 @@
     "variations": []
   },
   {
-    "id": 8,
+    "id": 19,
     "slug": "blue-denim-jeans",
     "name": "Blue Denim Jeans",
     "category": "Women",
@@ -435,7 +435,7 @@
     "variations": []
   },
   {
-    "id": 9,
+    "id": 20,
     "slug": "basic-gray-jeans",
     "name": "Basic Gray Jeans",
     "category": "Women",
@@ -447,7 +447,7 @@
     "variations": []
   },
   {
-    "id": 10,
+    "id": 21,
     "slug": "slim-fit-blue-jeans",
     "name": "Slim Fit Blue Jeans",
     "category": "Women",
@@ -459,7 +459,7 @@
     "variations": []
   },
   {
-    "id": 11,
+    "id": 22,
     "slug": "blue-denim-shorts",
     "name": "Blue Denim Shorts",
     "category": "Women",
@@ -471,7 +471,7 @@
     "variations": []
   },
   {
-    "id": 12,
+    "id": 23,
     "slug": "anchor-bracelet",
     "name": "Anchor Bracelet",
     "category": "Accessories",
@@ -501,7 +501,7 @@
     ]
   },
   {
-    "id": 13,
+    "id": 24,
     "slug": "boho-bangle-bracelet",
     "name": "Boho Bangle Bracelet",
     "category": "Accessories",
@@ -531,7 +531,7 @@
     ]
   },
   {
-    "id": 14,
+    "id": 25,
     "slug": "buddha-bracelet",
     "name": "Buddha Bracelet",
     "category": "Accessories",
@@ -543,7 +543,7 @@
     "variations": []
   },
   {
-    "id": 15,
+    "id": 26,
     "slug": "light-brown-purse",
     "name": "Light Brown Purse",
     "category": "Accessories",
@@ -555,7 +555,7 @@
     "variations": []
   },
   {
-    "id": 16,
+    "id": 27,
     "slug": "black-over-the-shoulder-handbag",
     "name": "Black Over-the-shoulder Handbag",
     "category": "Accessories",
@@ -567,7 +567,7 @@
     "variations": []
   },
   {
-    "id": 17,
+    "id": 28,
     "slug": "bright-gold-purse-with-chain",
     "name": "Bright Gold Purse With Chain",
     "category": "Accessories",
@@ -579,7 +579,7 @@
     "variations": []
   },
   {
-    "id": 18,
+    "id": 29,
     "slug": "bright-red-bag",
     "name": "Bright Red Bag",
     "category": "Accessories",
@@ -615,7 +615,7 @@
     ]
   },
   {
-    "id": 19,
+    "id": 30,
     "slug": "dnk-sports-shoes-women",
     "name": "DNK Sports Shoes (Women)",
     "category": "Women",
@@ -653,7 +653,7 @@
     "featured": true
   },
   {
-    "id": 20,
+    "id": 31,
     "slug": "premium-leather-jacket",
     "name": "Premium Leather Jacket",
     "category": "Men",
@@ -683,7 +683,7 @@
     ]
   },
   {
-    "id": 21,
+    "id": 32,
     "slug": "classic-leather-belt",
     "name": "Classic Leather Belt",
     "category": "Accessories",
@@ -713,7 +713,7 @@
     ]
   },
   {
-    "id": 22,
+    "id": 33,
     "slug": "womens-casual-blazer",
     "name": "Women's Casual Blazer",
     "category": "Women",
@@ -743,7 +743,7 @@
     ]
   },
   {
-    "id": 23,
+    "id": 34,
     "slug": "canvas-sneakers",
     "name": "Canvas Sneakers",
     "category": "Women",
@@ -756,7 +756,7 @@
     "featured": true
   },
   {
-    "id": 24,
+    "id": 35,
     "slug": "classic-white-shirt",
     "name": "Classic White Shirt",
     "category": "Men",
@@ -768,7 +768,7 @@
     "variations": []
   },
   {
-    "id": 25,
+    "id": 36,
     "slug": "silk-scarf",
     "name": "Silk Scarf",
     "category": "Accessories",
@@ -780,7 +780,7 @@
     "variations": []
   },
   {
-    "id": 26,
+    "id": 37,
     "slug": "vintage-watch",
     "name": "Vintage Watch",
     "category": "Accessories",
@@ -804,7 +804,7 @@
     ]
   },
   {
-    "id": 27,
+    "id": 38,
     "slug": "wool-winter-coat",
     "name": "Wool Winter Coat",
     "category": "Women",
