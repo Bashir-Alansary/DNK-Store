@@ -34,8 +34,6 @@ var handleScroll = () => {
   navbar.classList.toggle("active", window.scrollY > 102);
 };
 
-console.log(document.location);
-
 if (
   document.location.pathname === "/index.html" ||
   document.location.pathname === "/"

@@ -525,7 +525,7 @@ a {
 }
 
 /* media querey */
-@media screen and (max-width: 955px) {
+@media screen and (max-width: 1200px) {
   .white-btn,
   .transparent-btn {
     display: block;

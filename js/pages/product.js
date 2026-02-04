@@ -1,6 +1,6 @@
 import { loader } from "/js/utils/loader.js";
 import { getProductByID, getProductsByCategory } from "/js/utils/product.js";
-import { addToCart, reloadCart } from "/js/utils/cart.js";
+import { addToCart } from "/js/utils/cart.js";
 import { createProductCard } from "/js/utils/productcard.js";
 await loader("nav");
 await loader("footer");

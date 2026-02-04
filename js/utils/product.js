@@ -1,8 +1,4 @@
 const allProducts = JSON.parse(await (await fetch('/assets/data/products.json')).text());
-allProducts.forEach(element => {
-    console.log(element.id);
-
-});
 
 export function getProductByID(productID) {
     return allProducts.find(product => product.id == productID) || {}

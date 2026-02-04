@@ -15,12 +15,20 @@
             <li class="link"><a href="#">Accessories</a></li>
             <li class="link mobile about-link"><a href="/pages/about.html">About</a></li>
             <li class="link mobile"><a href="/pages/contactus.html">Contact Us</a></li>
+            <li class="link mobile" onclick="
+              localStorage.setItem('userId' , '');
+              localStorage.setItem('userEmail' , '');
+            "><a href="/pages/login.html">Log Out</a></li>
           </ul>
         </div>
         <div class="right-content flx-c">
           <ul class="links">
             <li class="link"><a href="/pages/about.html">About</a></li>
             <li class="link"><a href="/pages/contactus.html">Contact Us</a></li>
+            <li class="link" onclick="
+              localStorage.setItem('userId' , '');
+              localStorage.setItem('userEmail' , '');
+            "><a href="/pages/login.html">Log Out</a></li>
           </ul>
           <div class="nav-actions">
             <a href="#" class="cart-link" id="nav-cart-btn">
@@ -30,7 +38,12 @@
                 <span class="amount">0</span>
               </span>
             </a>
-            <a href="/pages/login.html" class="login-link"
+            <a href="" class="login-link" onclick="if(localStorage.getItem('userId')){
+              alert('Already Signed In');
+              this.href = '/index.html'
+            } else {
+              this.href = '/pages/login.html'
+            }"
               ><i class="fa-solid fa-user"></i
             ></a>
           </div>
