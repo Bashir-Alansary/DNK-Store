@@ -61,9 +61,9 @@ function displayProductDetails(product) {
     img.addEventListener("mouseover", () => {
       document.querySelector(".mainImge img").src = imgSrc;
     });
-    img.addEventListener("mouseout", () => {
-      document.querySelector(".mainImge img").src = product.images?.[0] || "";
-    });
+    // img.addEventListener("mouseout", () => {
+    //   document.querySelector(".mainImge img").src = product.images?.[0] || "";
+    // });
     thumbnailsContainer.appendChild(img);
   });
 
@@ -85,6 +85,25 @@ function displayProductDetails(product) {
         `$${variation.price}`;
     });
     colorsContainer.appendChild(colorDiv);
+  });
+  const mainImageContainer = document.querySelector(".mainImge");
+  const mainImage = mainImageContainer.querySelector("img");
+
+  mainImageContainer.addEventListener("mousemove", (e) => {
+    const rect = mainImageContainer.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+
+    const originX = (x / rect.width) * 100;
+    const originY = (y / rect.height) * 100;
+
+    mainImage.style.transformOrigin = `${originX}% ${originY}%`;
+    mainImage.style.transform = "scale(2)";
+  });
+
+  mainImageContainer.addEventListener("mouseleave", () => {
+    mainImage.style.transform = "scale(1)";
+    mainImage.style.transformOrigin = "center center";
   });
 }
 

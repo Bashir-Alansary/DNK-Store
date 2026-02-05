@@ -39,7 +39,8 @@ ul {
 
 .mainImge {
   position: relative;
-  /* padding: 30px; */
+  overflow: hidden;
+  cursor: zoom-in;
 }
 
 .mainImge img {
@@ -47,6 +48,7 @@ ul {
   max-width: 600px;
   height: auto;
   display: block;
+  transition: transform 0.3s ease-out;
 }
 
 .mainImge .image-zoom-icon {

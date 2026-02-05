@@ -25,6 +25,7 @@ body {
 .container {
   background: #ffffff;
   width: 420px;
+  max-width: 90%;
   padding: 40px;
   border-radius: 16px;
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
@@ -35,16 +36,25 @@ body {
 }
 
 .login-form,
-.register-form {
+.register-form,
+.forgot-form,
+.reset-form {
   display: flex;
   flex-direction: column;
 }
 
-/* .login-form {
+.register-form,
+.forgot-form,
+.reset-form {
   display: none;
-} */
-.register-form {
-  display: none;
+}
+
+.forgot-password {
+  display: block;
+  text-align: right;
+  font-size: 13px;
+  margin-top: -10px;
+  margin-bottom: 10px;
 }
 
 .container h2 {
@@ -107,8 +117,7 @@ body {
   width: 45%;
   height: 100vh;
   overflow: hidden;
-  /* border-top-left-radius: 40px;
-  border-bottom-left-radius: 40px; */
+
 }
 
 .image img {
@@ -127,24 +136,30 @@ body {
     transform: none;
     margin: 40px auto;
   }
+
   .logo {
     padding: 20px;
     text-align: center;
   }
+
   .container {
-    background-image: url(/assets/images/login.jpeg);
+    background-image: url(/assets/images/login-image.png);
     background-repeat: no-repeat;
     background-size: cover;
   }
+
   .container h2 {
     color: #fff;
   }
+
   .container label {
     color: #fff;
   }
+
   .container p {
     color: #fff;
   }
+
   .container a {
     color: #91a1fc;
   }
