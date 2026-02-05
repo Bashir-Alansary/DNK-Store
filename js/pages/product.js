@@ -35,7 +35,8 @@ async function initProductPage() {
       alert(`${product.name} added to cart`);
     });
   }
-
+  document.querySelector(".product-description").innerText =
+    product.description;
   document.querySelectorAll(".category-link").forEach((link) => {
     link.href = `/pages/shop.html?category=${product.category}`;
     link.innerText = product.category;
