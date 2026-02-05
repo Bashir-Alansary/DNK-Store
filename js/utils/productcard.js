@@ -1,3 +1,5 @@
+import { getPrice } from "/js/utils/product.js";
+
 const productCardTemplate = await (
   await fetch("/assets/elements/productcard.html")
 ).text();
@@ -30,9 +32,10 @@ export function createProductCard(productID) {
   const category = card.querySelector(".category");
   category.textContent = product.category;
 
-  const price = card.querySelector(".original-price");
-  price.textContent = product.price;
-
+  const original_price = card.querySelector(".original-price");
+  original_price.textContent = Math.floor(getPrice(product.price) *1.25).toFixed(2) + " $";
+  const current_price = card.querySelector(".current-price");
+  current_price.textContent = getPrice(product.price).toFixed(2) + " $";
   if (product.type === "variable") {
     const colorsContainer = card.querySelector(".colors");
     product.variations.forEach((variation, index) => {

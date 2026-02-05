@@ -14,7 +14,7 @@
     ],
     "variations": [
       {
-        "color": "yellow",
+        "color": "blue",
         "price": 150,
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/sports-shoe1-600x600.jpg"
       },
@@ -24,7 +24,7 @@
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/sports-shoe2-600x600.jpg"
       },
       {
-        "color": "blue",
+        "color": "yellow",
         "price": 200,
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/sports-shoe3-600x600.jpg"
       },
@@ -43,25 +43,19 @@
     "type": "variable",
     "price": "$165.00",
     "images": [
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-accessory1-600x600.jpg",
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory1-c.jpg",
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory1-b.jpg"
+      "https://tse3.mm.bing.net/th/id/OIP.jZwJe58euWA4Fhol2-frrgHaHa?w=700&h=700&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://web.tradekorea.com/product/149/1895149/Classic_Acetate___Thin_Stainless_Steel__Frame_Sunglasses_6.jpg"
     ],
     "variations": [
       {
         "color": "black",
         "price": 165,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-accessory1-600x600.jpg"
+        "image": "https://tse3.mm.bing.net/th/id/OIP.jZwJe58euWA4Fhol2-frrgHaHa?w=700&h=700&rs=1&pid=ImgDetMain&o=7&rm=3"
       },
       {
         "color": "gold",
         "price": 175,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory1-c.jpg"
-      },
-      {
-        "color": "silver",
-        "price": 170,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory1-b.jpg"
+        "image": "https://web.tradekorea.com/product/149/1895149/Classic_Acetate___Thin_Stainless_Steel__Frame_Sunglasses_6.jpg"
       }
     ],
     "rating": 4.5
@@ -80,17 +74,17 @@
     ],
     "variations": [
       {
-        "color": "black",
+        "color": "blue",
         "price": 45,
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/tshirt4-600x600.jpg"
       },
       {
-        "color": "white",
+        "color": "orange",
         "price": 45,
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/tshirt7-600x600.jpg"
       },
       {
-        "color": "gray",
+        "color": "green",
         "price": 50,
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/tshirt5-600x600.jpg"
       }
@@ -98,8 +92,8 @@
   },
   {
     "id": 4,
-    "slug": "linen-cargo-pants",
-    "name": "Linen Cargo Pants",
+    "slug": "men-casual-pants",
+    "name": "Men Casual Pants",
     "category": "Men",
     "type": "variable",
     "price": "$125.00",
@@ -110,12 +104,12 @@
     ],
     "variations": [
       {
-        "color": "khaki",
+        "color": "darkblue",
         "price": 125,
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-m-jeans2-600x600.jpg"
       },
       {
-        "color": "olive",
+        "color": "blue",
         "price": 135,
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-m-jeans3-600x600.jpg"
       },
@@ -129,8 +123,8 @@
   },
   {
     "id": 5,
-    "slug": "floral-summer-dress",
-    "name": "Floral Summer Dress",
+    "slug": "women-casual-jeans",
+    "name": "Women Casual Jeans",
     "category": "Women",
     "type": "simple",
     "price": "$89.00",
@@ -154,8 +148,8 @@
   },
   {
     "id": 7,
-    "slug": "premium-cotton-socks-pack",
-    "name": "Premium Cotton Socks Pack",
+    "slug": "sports-shoes",
+    "name": "Sports Shoes",
     "category": "Men",
     "type": "simple",
     "price": "$28.00",
@@ -167,38 +161,32 @@
   },
   {
     "id": 8,
-    "slug": "athletic-leggings",
-    "name": "Athletic Leggings",
+    "slug": "women-denim-jeans",
+    "name": "Women Denim Jeans",
     "category": "Women",
     "type": "variable",
     "price": "$78.00",
     "images": [
       "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-w-jeans3-600x600.jpg",
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-w-jeans4-600x600.jpg",
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-w-jeans1-600x600.jpg"
+      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-w-jeans4-600x600.jpg"
     ],
     "variations": [
       {
-        "color": "black",
+        "color": "blue",
         "price": 78,
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-w-jeans3-600x600.jpg"
       },
       {
-        "color": "navy",
+        "color": "grey",
         "price": 82,
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-w-jeans4-600x600.jpg"
-      },
-      {
-        "color": "charcoal",
-        "price": 80,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-w-jeans1-600x600.jpg"
       }
     ]
   },
   {
     "id": 9,
-    "slug": "classic-fedora-hat",
-    "name": "Classic Fedora Hat",
+    "slug": "heart-necklace",
+    "name": "Heart Necklace",
     "category": "Accessories",
     "type": "variable",
     "price": "$95.00",
@@ -209,7 +197,7 @@
     ],
     "variations": [
       {
-        "color": "black",
+        "color": "gold",
         "price": 95,
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory2-b.jpg"
       },
@@ -228,8 +216,8 @@
   },
   {
     "id": 10,
-    "slug": "eco-friendly-bomber-jacket",
-    "name": "Eco-Friendly Bomber Jacket",
+    "slug": "men-hoodie",
+    "name": "Men Hoodie",
     "category": "Men",
     "type": "simple",
     "price": "$215.00",
@@ -253,8 +241,8 @@
   },
   {
     "id": 12,
-    "slug": "quilted-puffer-vest",
-    "name": "Quilted Puffer Vest",
+    "slug": "men-hoodie",
+    "name": "Men Hoodie",
     "category": "Men",
     "type": "variable",
     "price": "$145.00",
@@ -265,17 +253,17 @@
     ],
     "variations": [
       {
-        "color": "black",
+        "color": "navy",
         "price": 145,
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie2-600x600.jpg"
       },
       {
-        "color": "navy",
+        "color": "green",
         "price": 150,
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie3-600x600.jpg"
       },
       {
-        "color": "burgundy",
+        "color": "red",
         "price": 155,
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie4.jpg-600x600.jpg"
       }
@@ -289,7 +277,7 @@
     "type": "simple",
     "price": "$48.00",
     "images": [
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/tshirt1-600x600.jpg"
+      "https://th.bing.com/th/id/R.e8dc839d26bf1d4703a94a27f50fcba6?rik=UOk4y1WpMvlaww&riu=http%3a%2f%2fshop.publicmyth.com%2fcdn%2fshop%2ffiles%2fBlack-Long-Sleeve_Crop-Top.jpg%3fv%3d1713893794&ehk=%2fYRJsWnTuwZvgsScA5FiYQShyIb1PcrKuoNRNR5xuGI%3d&risl=&pid=ImgRaw&r=0"
     ],
     "variations": [],
     "rating": 4.5
@@ -380,7 +368,7 @@
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie1-600x600.jpg"
       },
       {
-        "color": "blue",
+        "color": "navy",
         "price": 150,
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie2-600x600.jpg"
       },
@@ -489,7 +477,7 @@
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-accessory2-600x600.jpg"
       },
       {
-        "color": "brown",
+        "color": "gold",
         "price": 170,
         "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory2-b.jpg"
       },
@@ -660,25 +648,25 @@
     "type": "variable",
     "price": "$280.00",
     "images": [
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/sports-shoe1-600x600.jpg",
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/sports-shoe2-600x600.jpg",
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/sports-shoe3-600x600.jpg"
+      "https://media.istockphoto.com/id/505623612/photo/leather-jacket.jpg?s=1024x1024&w=is&k=20&c=xr4w6M-hXP8P5SUTaIh3MZqFfqkm7_rWVlIX97UjVyk=",
+      "https://media.istockphoto.com/id/1450117091/photo/male-leather-jacket.jpg?s=1024x1024&w=is&k=20&c=ZvojqVoJs0K5g0Gfye01P0eo1f-dR4-0t0xMadMMKoQ=",
+      "https://media.istockphoto.com/id/182483132/photo/tan-leather-jacket.jpg?s=1024x1024&w=is&k=20&c=Q319iS4u67v1dC2EcCchnlJdUQazSRTdClWaQYL576g="
     ],
     "variations": [
       {
         "color": "black",
         "price": 280,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/sports-shoe1-600x600.jpg"
+        "image": "https://media.istockphoto.com/id/505623612/photo/leather-jacket.jpg?s=1024x1024&w=is&k=20&c=xr4w6M-hXP8P5SUTaIh3MZqFfqkm7_rWVlIX97UjVyk="
       },
       {
         "color": "brown",
         "price": 290,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/sports-shoe2-600x600.jpg"
+        "image": "https://media.istockphoto.com/id/1450117091/photo/male-leather-jacket.jpg?s=1024x1024&w=is&k=20&c=ZvojqVoJs0K5g0Gfye01P0eo1f-dR4-0t0xMadMMKoQ="
       },
       {
         "color": "tan",
         "price": 300,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/sports-shoe3-600x600.jpg"
+        "image": "https://media.istockphoto.com/id/182483132/photo/tan-leather-jacket.jpg?s=1024x1024&w=is&k=20&c=Q319iS4u67v1dC2EcCchnlJdUQazSRTdClWaQYL576g="
       }
     ]
   },
@@ -690,25 +678,19 @@
     "type": "variable",
     "price": "$85.00",
     "images": [
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-accessory2-600x600.jpg",
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory2-b.jpg",
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory2-c.jpg"
+      "https://i.etsystatic.com/53070615/r/il/0a21f4/6480354755/il_300x300.6480354755_cv9s.jpg",
+      "https://tse2.mm.bing.net/th/id/OIP.J13aCS93g9wmbnnitpF4oQHaE5?rs=1&pid=ImgDetMain&o=7&rm=3"
     ],
     "variations": [
       {
         "color": "black",
         "price": 85,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-accessory2-600x600.jpg"
+        "image": "https://i.etsystatic.com/53070615/r/il/0a21f4/6480354755/il_300x300.6480354755_cv9s.jpg"
       },
       {
         "color": "brown",
         "price": 90,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory2-b.jpg"
-      },
-      {
-        "color": "tan",
-        "price": 95,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory2-c.jpg"
+        "image": "https://tse2.mm.bing.net/th/id/OIP.J13aCS93g9wmbnnitpF4oQHaE5?rs=1&pid=ImgDetMain&o=7&rm=3"
       }
     ]
   },
@@ -720,25 +702,25 @@
     "type": "variable",
     "price": "$195.00",
     "images": [
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie1-600x600.jpg",
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie2-600x600.jpg",
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie3-600x600.jpg"
+      "https://media.istockphoto.com/id/914192800/photo/navy-blue-woman-leather-jacket-isolated-on-white.jpg?s=1024x1024&w=is&k=20&c=W-pFWthrRjZz0U4__Tr-uL4P6O-RTaMPs2keP57a3N4=",
+      "https://media.istockphoto.com/id/832092326/photo/silver-woman-leather-jacket-isolated-on-white.jpg?s=1024x1024&w=is&k=20&c=X_tD-TJQKggVzjjLu-8jiPd1CJnop4C-s6uTmVjY6qM=",
+      "https://media.istockphoto.com/id/1366191833/photo/female-beige-color-leather-jacket-back-view-womens-garment.jpg?s=1024x1024&w=is&k=20&c=CMM00jxjrg1txtpNa9EBd8Gc-ola8sK5krbZDpLQYEo="
     ],
     "variations": [
       {
         "color": "navy",
         "price": 195,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie1-600x600.jpg"
+        "image": "https://media.istockphoto.com/id/914192800/photo/navy-blue-woman-leather-jacket-isolated-on-white.jpg?s=1024x1024&w=is&k=20&c=W-pFWthrRjZz0U4__Tr-uL4P6O-RTaMPs2keP57a3N4="
       },
       {
         "color": "gray",
         "price": 200,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie2-600x600.jpg"
+        "image": "https://media.istockphoto.com/id/832092326/photo/silver-woman-leather-jacket-isolated-on-white.jpg?s=1024x1024&w=is&k=20&c=X_tD-TJQKggVzjjLu-8jiPd1CJnop4C-s6uTmVjY6qM="
       },
       {
         "color": "beige",
         "price": 205,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie3-600x600.jpg"
+        "image": "https://media.istockphoto.com/id/1366191833/photo/female-beige-color-leather-jacket-back-view-womens-garment.jpg?s=1024x1024&w=is&k=20&c=CMM00jxjrg1txtpNa9EBd8Gc-ola8sK5krbZDpLQYEo="
       }
     ]
   },
@@ -757,8 +739,8 @@
   },
   {
     "id": 35,
-    "slug": "classic-white-shirt",
-    "name": "Classic White Shirt",
+    "slug": "classic-blue-shirt",
+    "name": "Classic blue Shirt",
     "category": "Men",
     "type": "simple",
     "price": "$55.00",
@@ -775,7 +757,7 @@
     "type": "simple",
     "price": "$120.00",
     "images": [
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory1-c.jpg"
+      "https://tse4.mm.bing.net/th/id/OIP.UNIu06YOYbSX0-SfwnGlWwAAAA?rs=1&pid=ImgDetMain&o=7&rm=3"
     ],
     "variations": []
   },
@@ -787,19 +769,19 @@
     "type": "variable",
     "price": "$225.00",
     "images": [
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-accessory3-600x600.jpg",
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory1-b.jpg"
+      "https://tse1.mm.bing.net/th/id/OIP.b3JVh6gxttCKxiCjmY58VAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://www.careofcarl.com/bilder/artiklar/600x600_grey_4_5/20939610.jpg"
     ],
     "variations": [
       {
         "color": "silver",
         "price": 225,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-accessory3-600x600.jpg"
+        "image": "https://tse1.mm.bing.net/th/id/OIP.b3JVh6gxttCKxiCjmY58VAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
       },
       {
-        "color": "gold",
+        "color": "black",
         "price": 250,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2022/08/product-accessory1-b.jpg"
+        "image": "https://www.careofcarl.com/bilder/artiklar/600x600_grey_4_5/20939610.jpg"
       }
     ]
   },
@@ -811,31 +793,31 @@
     "type": "variable",
     "price": "$320.00",
     "images": [
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie1-600x600.jpg",
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie2-600x600.jpg",
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie3-600x600.jpg",
-      "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie4.jpg-600x600.jpg"
+      "https://media.istockphoto.com/id/528378569/photo/women-coat.jpg?s=1024x1024&w=is&k=20&c=GaF2AS6P4WP9qdQvA8ZkkgpIZAtTsKRvSp6DqUAN3oQ=",
+      "https://media.istockphoto.com/id/186853374/photo/womans-coat-isolated.jpg?s=1024x1024&w=is&k=20&c=tog8iKOXE_N6GqWPaBQLz02ujOvt8DieIvwC2pF_qCc=",
+      "https://media.istockphoto.com/id/184330267/photo/womans-coat-isolated.jpg?s=1024x1024&w=is&k=20&c=2qxm9Op7t4gW5d_4bdnaQ_eOKGBAFfH8Q5tFkHk-P3I=",
+      "https://media.istockphoto.com/id/1281561769/photo/elegant-grey-wool-womens-coat.jpg?s=1024x1024&w=is&k=20&c=G-bftcRD4AfvRO3y6z_q_r9PhV7pLMWe9cKx0RicPNM="
     ],
     "variations": [
       {
         "color": "black",
         "price": 320,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie1-600x600.jpg"
+        "image": "https://media.istockphoto.com/id/528378569/photo/women-coat.jpg?s=1024x1024&w=is&k=20&c=GaF2AS6P4WP9qdQvA8ZkkgpIZAtTsKRvSp6DqUAN3oQ="
       },
       {
-        "color": "charcoal",
+        "color": "red",
         "price": 330,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie2-600x600.jpg"
+        "image": "https://media.istockphoto.com/id/186853374/photo/womans-coat-isolated.jpg?s=1024x1024&w=is&k=20&c=tog8iKOXE_N6GqWPaBQLz02ujOvt8DieIvwC2pF_qCc="
       },
       {
-        "color": "navy",
+        "color": "beige",
         "price": 340,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie3-600x600.jpg"
+        "image": "https://media.istockphoto.com/id/184330267/photo/womans-coat-isolated.jpg?s=1024x1024&w=is&k=20&c=2qxm9Op7t4gW5d_4bdnaQ_eOKGBAFfH8Q5tFkHk-P3I="
       },
       {
-        "color": "camel",
+        "color": "gray",
         "price": 350,
-        "image": "https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie4.jpg-600x600.jpg"
+        "image": "https://media.istockphoto.com/id/1281561769/photo/elegant-grey-wool-womens-coat.jpg?s=1024x1024&w=is&k=20&c=G-bftcRD4AfvRO3y6z_q_r9PhV7pLMWe9cKx0RicPNM="
       }
     ],
     "rating": 4.5

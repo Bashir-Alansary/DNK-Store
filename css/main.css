@@ -81,7 +81,7 @@ a {
   left: 0;
   width: 100%;
   transition: 0.5s;
-  z-index: 9999;
+  z-index: 9997;
 }
 
 .navbar.active {
@@ -216,7 +216,7 @@ a {
   right: 0;
   height: 100vh;
   background: #0084d657;
-  z-index: 9998;
+  z-index: 9999;
 }
 
 .cart-sidebar .sidebar {
@@ -547,7 +547,7 @@ a {
     position: fixed;
     width: 350px;
     height: 800px;
-    z-index: 9999;
+    z-index: 9998;
     right: -350px;
     top: 70px;
     margin-top: 0;
