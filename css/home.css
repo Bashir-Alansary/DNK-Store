@@ -11,7 +11,7 @@
 
 .hero .hero-content h1 {
   font-size: 66px;
-  color: #fff;
+  color: var(--text-main);
   line-height: 1.4em;
   margin-bottom: 22px;
   margin-top: 0;
@@ -19,18 +19,18 @@
 
 .hero .hero-content h3 {
   font-size: 26px;
-  color: #fff;
+  color: var(--text-main);
   margin-top: 0;
   margin-bottom: 50px;
 }
 
 .hero .hero-btns .transparent-btn {
-  color: #fff;
+  color: var(--text-main);
   margin-left: 20px;
 }
 
 .hero .hero-btns .transparent-btn:hover {
-  background: #fff;
+  background: var(--text-main);
   color: #000;
 }
 
@@ -87,12 +87,12 @@
 
 .offers .overlay .text-bx h3 {
   font-size: 26px;
-  color: #fff;
+  color: var(--text-main);
   margin-bottom: 0;
 }
 
 .offers .overlay .text-bx p {
-  color: #fff;
+  color: var(--text-main);
   line-height: 1.6;
   margin-bottom: 40px;
 }
@@ -109,6 +109,7 @@
   padding: 30px;
   font-size: 42px;
   margin: 0 auto 50px;
+  color: var(--primary-color);
 }
 
 .featured h2::after {
@@ -118,7 +119,7 @@
   bottom: 0;
   width: 26%;
   height: 1.7px;
-  background: #0084d6;
+  background: var(--secondary-color);
 }
 
 .featured .featured-content {
