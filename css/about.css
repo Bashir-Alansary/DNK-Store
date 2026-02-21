@@ -4,13 +4,6 @@
   box-sizing: border-box;
 }
 
-body {
-  font-family: "Lato", sans-serif;
-}
-#nav {
-  position: relative;
-  z-index: 2;
-}
 .about-head {
   display: flex;
   align-items: center;
@@ -45,7 +38,7 @@ body {
   z-index: 2;
 }
 .about-details {
-  background-color: #f5f7f9;
+  background-color: var(--bg);
   padding: 50px 30px;
 }
 .break-line {
@@ -55,7 +48,7 @@ body {
   background-color: #2776c5;
 }
 .about-details-data {
-  background-color: #ffff;
+  background-color: var(--secondary-bg);;
   display: flex;
   width: 95%;
   margin: auto;
@@ -72,6 +65,7 @@ body {
   font-weight: bolder;
   font-size: 40px;
   line-height: 1.5;
+  color: var(--primary-color);
 }
 .about-details-data-part1 p {
   color: #929498;
@@ -88,6 +82,7 @@ body {
   width: 77%;
   margin-left: auto;
   margin-right: auto;
+  color: var(--primary-color);
 }
 
 .our-team-main .team-info {
@@ -98,7 +93,7 @@ body {
 }
 .our-team-main .team-info p {
   text-align: center;
-  color: #404143;
+  color: #707171;
   line-height: 2em;
   font-size: 17px;
 }
@@ -153,6 +148,7 @@ body {
   line-height: 1.2em;
   font-family: "Lato", sans-serif;
   font-weight: 700;
+  color: #000;
 }
 
 .card p {
@@ -216,6 +212,8 @@ body {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  background: #fff;
+  padding: 20px;
   align-items: center;
 }
 .detail-card img {

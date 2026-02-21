@@ -130,6 +130,7 @@ body {
   display: flex;
   flex-direction: column;
   padding-top: 80px;
+  color: var(--primary-color);
 }
 
 .small-title {

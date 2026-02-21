@@ -14,7 +14,7 @@ ul {
 
 .product-page {
   font-family: "Poppins", sans-serif;
-  background-color: #f5f7f9;
+  background-color: var(--secondary-bg);
   margin: auto;
 }
 
@@ -105,7 +105,7 @@ ul {
 }
 
 .product-info p a {
-  color: black;
+  color: var(--primary-color);
   /* margin: 15px; */
 }
 
@@ -117,24 +117,26 @@ ul {
   margin-top: 10px;
   font-weight: 400;
   font-size: 25px;
+  color: var(--primary-color);
 }
 
 .product-price {
   font-size: 20px;
   margin: 15px 0;
   font-weight: 600;
+  color: var(--primary-color);
 }
 
 .shipping-note {
-  color: dimgray;
+  color: #9b9b9b;
   font-size: 14px;
   font-weight: lighter;
 }
 
 .product-description {
-  font-size: 14px;
+  font-size: 15px;
   line-height: 30px;
-  color: dimgray;
+  color: #9b9b9b;
   margin-bottom: 20px;
 }
 
@@ -237,7 +239,7 @@ ul {
 
 .product-meta .sku {
   margin-right: 20px;
-  color: dimgray;
+  color: #9b9b9b;
 }
 
 .product-meta .category {
@@ -245,7 +247,7 @@ ul {
 }
 
 .product-meta a {
-  color: black;
+  color: var(--primary-color);
 }
 
 .product-meta a:hover {
@@ -264,6 +266,7 @@ ul {
   /* margin-left: 50px; */
   /* padding-top: 10px; */
   margin-bottom: 40px;
+  color: var(--primary-color);
 }
 
 .tabActive:hover {
@@ -290,6 +293,7 @@ ul {
 .product-tabs .tabs-content .tab-panel {
   /* margin-left: 50px; */
   margin-top: 10px;
+  color: var(--primary-color);
 }
 
 .tab-panel h2 {
@@ -329,12 +333,12 @@ ul {
 
 .item-4 {
   grid-area: box4;
-  background-color: #fff;
+  background-color: var(--secondary-bg);
 }
 
 .item-5 {
   grid-area: box5;
-  background-color: #fff;
+  background-color: var(--secondary-bg);
 }
 
 .item-6 {
@@ -444,6 +448,7 @@ tab3
 .related-products h2 {
   font-size: 2.5rem;
   margin-bottom: 20px;
+  color: var(--primary-color);
 }
 
 .related-products .products-list {
@@ -506,6 +511,7 @@ tab3
     font-size: 1.4rem;
     text-align: center;
     margin: 10px auto;
+
   }
   /* .product-image-thumbnails img {
     width: 60px;

@@ -58,3 +58,53 @@ if (
     }
   });
 }
+
+
+// dark mode
+const body = document.querySelector('body');
+const modeBtn = document.querySelector('.mode-btn');
+const modeIcon = document.querySelector('.mode-icon');
+const indicator = document.querySelector('.indicator'); 
+
+function store(value){
+  localStorage.setItem('darkmode', value);
+}
+
+function load(){
+  const darkmode = localStorage.getItem('darkmode');
+
+  if(!darkmode){
+    store(false);
+    modeIcon.classList.add('fa-sun');
+  } else if( darkmode == 'true'){ 
+    body.classList.add('darkmode');
+    modeIcon.classList.add('fa-moon');
+    indicator.style.transform = 'translateX(25px)'; 
+  } else if(darkmode == 'false'){ 
+    modeIcon.classList.add('fa-sun');
+    indicator.style.transform = 'translateX(0px)';
+  }
+}
+
+load();
+
+modeBtn.addEventListener('click', () => {
+
+  body.classList.toggle('darkmode');
+  modeIcon.classList.add('animated');
+  const isDark = body.classList.contains('darkmode');
+  
+  store(isDark);
+
+  if (isDark) {
+    indicator.style.transform = 'translateX(25px)';
+    modeIcon.classList.replace('fa-sun', 'fa-moon');
+  } else {
+    indicator.style.transform = 'translateX(0px)'; 
+    modeIcon.classList.replace('fa-moon', 'fa-sun');
+  }
+
+  setTimeout(() => {
+    modeIcon.classList.remove('animated');
+  }, 500);
+});
